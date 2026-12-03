@@ -1,0 +1,294 @@
+{
+  "id": "susejing-themes-nte-part1",
+  "name": "Susejing NTE Part 1",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "Temas Neverness to Everness / gacha aesthetic - Part 1. Personajes con estilo elegante y colores únicos por arte.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing/Susejing-Themes-NTE-Part1",
+  "hosts": [],
+  "categories": ["themes"],
+  "capabilities": ["screen"],
+  "screen": {
+    "label": "Susejing NTE 1",
+    "labelEn": "Susejing NTE 1",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": ["menu", "settings"]
+  },
+  "appThemes": [
+    {
+      "id": "nte-cat-pink-stand",
+      "name": {"es": "NTE • Cat Pink Stand", "en": "NTE • Cat Pink Stand"},
+      "colors": {
+        "accent": "#F472B6",
+        "onAccent": "#1A0A12",
+        "background": "#0F0810",
+        "surface": "#1A1018",
+        "surfaceHigh": "#2A1824",
+        "railPanel": "#120A12",
+        "textPrimary": "#FDF2F8",
+        "textSecondary": "#C4A0B0",
+        "focus": "#FB7185",
+        "onFocus": "#1A0508",
+        "outline": "#4A2040",
+        "border": "#6B2D55"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-cat-pink-stand",
+          "fit": "top",
+          "dim": 0.55
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-cat-pink-stand",
+          "path": "004.webp",
+          "sha256": "9ba83ef3605dc52a072f39adabce53a00dfcb7ac82507bd17c28591887e7d89a",
+          "bytes": 140026
+        }
+      ],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-cat-pink-sit",
+      "name": {"es": "NTE • Cat Pink Sit", "en": "NTE • Cat Pink Sit"},
+      "colors": {
+        "accent": "#EC4899",
+        "onAccent": "#1A0A12",
+        "background": "#120A14",
+        "surface": "#1C121C",
+        "surfaceHigh": "#2C1C28",
+        "railPanel": "#140C16",
+        "textPrimary": "#FDF2F8",
+        "textSecondary": "#C4A0B8",
+        "focus": "#F472B6",
+        "onFocus": "#1A0508",
+        "outline": "#4A2048",
+        "border": "#6B2D60"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-cat-pink-sit",
+          "fit": "top",
+          "dim": 0.52
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-cat-pink-sit",
+          "path": "005.webp",
+          "sha256": "2d88a8860192db8e51ef6d2ba2b77ec94c240593de53f5043234866e40e2dbd0",
+          "bytes": 120850
+        }
+      ],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-cheer-reach",
+      "name": {"es": "NTE • Cheer Reach", "en": "NTE • Cheer Reach"},
+      "colors": {
+        "accent": "#F59E0B",
+        "onAccent": "#1A1200",
+        "background": "#0C0A08",
+        "surface": "#181410",
+        "surfaceHigh": "#282018",
+        "railPanel": "#100C08",
+        "textPrimary": "#FFF8E8",
+        "textSecondary": "#C4B08A",
+        "focus": "#FBBF24",
+        "onFocus": "#1A1200",
+        "outline": "#4A3A15",
+        "border": "#6B521F"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-cheer-reach",
+          "fit": "top",
+          "dim": 0.48
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-cheer-reach",
+          "path": "008.webp",
+          "sha256": "b267bd72a0a7a68ab589ee6017bfb6c6f559cc86e2ab9670b7e4920c10a6fad6",
+          "bytes": 107888
+        }
+      ],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-vampire-halloween",
+      "name": {"es": "NTE • Vampire Night", "en": "NTE • Vampire Night"},
+      "colors": {
+        "accent": "#DC2626",
+        "onAccent": "#FFFFFF",
+        "background": "#0A0608",
+        "surface": "#160C10",
+        "surfaceHigh": "#241418",
+        "railPanel": "#0C080A",
+        "textPrimary": "#FEE2E2",
+        "textSecondary": "#C4A0A0",
+        "focus": "#F87171",
+        "onFocus": "#1A0505",
+        "outline": "#4A1520",
+        "border": "#6B1F30"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-vampire-halloween",
+          "fit": "top",
+          "dim": 0.58
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-vampire-halloween",
+          "path": "009.webp",
+          "sha256": "8254ccc30143c8120627f243a2fca6e2097dc3dd3c605ddf1683dd79ef628d7e",
+          "bytes": 134096
+        }
+      ],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-latex-cat",
+      "name": {"es": "NTE • Latex Cat", "en": "NTE • Latex Cat"},
+      "colors": {
+        "accent": "#64748B",
+        "onAccent": "#0F172A",
+        "background": "#0A0C10",
+        "surface": "#141820",
+        "surfaceHigh": "#1E2430",
+        "railPanel": "#0C0E14",
+        "textPrimary": "#F1F5F9",
+        "textSecondary": "#94A3B8",
+        "focus": "#94A3B8",
+        "onFocus": "#0F172A",
+        "outline": "#334155",
+        "border": "#475569"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-latex-cat",
+          "fit": "top",
+          "dim": 0.60
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-latex-cat",
+          "path": "011.webp",
+          "sha256": "5f0a3ee7a336dabe70f74c4edffceca44594877ec6abccf4aee35aa8b3257fce",
+          "bytes": 128166
+        }
+      ],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-casual-orange",
+      "name": {"es": "NTE • Casual Orange", "en": "NTE • Casual Orange"},
+      "colors": {
+        "accent": "#F97316",
+        "onAccent": "#1A0A00",
+        "background": "#0C0806",
+        "surface": "#18120E",
+        "surfaceHigh": "#281C16",
+        "railPanel": "#100C08",
+        "textPrimary": "#FFF7ED",
+        "textSecondary": "#C4A890",
+        "focus": "#FB923C",
+        "onFocus": "#1A0A00",
+        "outline": "#4A2C15",
+        "border": "#6B3F1F"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-casual-orange",
+          "fit": "top",
+          "dim": 0.50
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-casual-orange",
+          "path": "017.webp",
+          "sha256": "70cbb7d720599b06b04671808737731f3d9811867e1892a0168724b63fdc7382",
+          "bytes": 113380
+        }
+      ],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-halloween-group",
+      "name": {"es": "NTE • Halloween Crew", "en": "NTE • Halloween Crew"},
+      "colors": {
+        "accent": "#A855F7",
+        "onAccent": "#1A0A1F",
+        "background": "#0C0612",
+        "surface": "#180E20",
+        "surfaceHigh": "#281830",
+        "railPanel": "#100A16",
+        "textPrimary": "#FAF5FF",
+        "textSecondary": "#C4A0D0",
+        "focus": "#C084FC",
+        "onFocus": "#1A0A1F",
+        "outline": "#4A2060",
+        "border": "#6B2D80"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-halloween-group",
+          "fit": "top",
+          "dim": 0.45
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-halloween-group",
+          "path": "022.webp",
+          "sha256": "180228f9aecf1796ac8858f98dee8fab30714502d9cec595171b285e19238aa5",
+          "bytes": 320280
+        }
+      ],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-moon-silver",
+      "name": {"es": "NTE • Moon Silver", "en": "NTE • Moon Silver"},
+      "colors": {
+        "accent": "#94A3B8",
+        "onAccent": "#0F172A",
+        "background": "#060810",
+        "surface": "#0E121C",
+        "surfaceHigh": "#1A2030",
+        "railPanel": "#080C14",
+        "textPrimary": "#F1F5F9",
+        "textSecondary": "#94A3B8",
+        "focus": "#CBD5E1",
+        "onFocus": "#0F172A",
+        "outline": "#334155",
+        "border": "#475569"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-moon-silver",
+          "fit": "top",
+          "dim": 0.55
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-moon-silver",
+          "path": "038.webp",
+          "sha256": "eda9899492fed890a01c6e72a41905fb233450096d0572c0a4067a262cb7d156",
+          "bytes": 107022
+        }
+      ],
+      "adjustable": {"background": true}
+    }
+  ]
+}
