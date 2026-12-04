@@ -1,19 +1,27 @@
-# Susejing Themes - NTE Part 1
+# Susejing Themes · NTE Clean Part 1
 
-Kino theme pack for Neverness to Everness / elegant gacha character arts.
+Temas Kino oficiales de **Neverness to Everness** (solo imágenes correctas).
 
-**8 themes** with 9:16 portrait backgrounds, `fit: "top"`, unique color palettes per art.
+- **8 temas** elegantes
+- Fondos 9:16 con `fit: "top"`
+- Paletas de color por personaje
+- Icono NTE personalizado
 
-## Themes
-- Cat Pink Stand / Sit
-- Cheer Reach
-- Vampire Night
-- Latex Cat
-- Casual Orange
-- Halloween Crew
-- Moon Silver
+## Instalación en Kino
 
-## Install
-Use the kino-plugin.json from this repo (apiVersion 26, appThemes structure).
+Usa la dirección del repositorio:
 
-Author: Susejing
+```
+Susejing/Susejing-Themes-NTE-Part1
+```
+
+O descarga el ZIP y cárgalo manualmente.
+
+## Contenido
+- `001.webp` → `008.webp`
+- `kino-plugin.json` (apiVersion 26)
+- `plugin.js`
+- `icon.png`
+
+**Autor:** Susejing  
+**Total de packs NTE Clean:** 7 (53 temas en total)
