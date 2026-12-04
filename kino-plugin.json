@@ -1,0 +1,86 @@
+{
+  "id": "susejing-nte-clean-part1",
+  "name": "Susejing NTE Clean Part 1",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "Temas Neverness to Everness (solo imágenes correctas) - Part 1. Colores elegantes por personaje.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing/Susejing-Themes-NTE",
+  "hosts": [],
+  "categories": ["themes"],
+  "capabilities": ["screen"],
+  "screen": {
+    "label": "NTE Clean 1",
+    "labelEn": "NTE Clean 1",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": ["menu", "settings"]
+  },
+  "appThemes": [
+    {
+      "id": "nte-c001-crimson-city",
+      "name": {"es": "NTE • Crimson City", "en": "NTE • Crimson City"},
+      "colors": {"accent": "#E11D48", "onAccent": "#FFFFFF", "background": "#0A0406", "surface": "#160A0E", "surfaceHigh": "#241218", "railPanel": "#0C0608", "textPrimary": "#FFE8EC", "textSecondary": "#C49AA0", "focus": "#FB7185", "onFocus": "#1A0508", "outline": "#4A1520", "border": "#6B1F30"},
+      "background": {"image": {"asset": "nte-c001", "fit": "top", "dim": 0.55}},
+      "assets": [{"id": "nte-c001", "path": "001.webp", "sha256": "561ef1e9aeb1001d0e88252ee3aace0d608409a571b9e8197c37ad789453a3a9", "bytes": 110066}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c002-tomato-lacrimosa",
+      "name": {"es": "NTE • Tomato Lacrimosa", "en": "NTE • Tomato Lacrimosa"},
+      "colors": {"accent": "#DC2626", "onAccent": "#FFFFFF", "background": "#0C0404", "surface": "#1A0A0A", "surfaceHigh": "#2A1212", "railPanel": "#100606", "textPrimary": "#FEE2E2", "textSecondary": "#FCA5A5", "focus": "#EF4444", "onFocus": "#1A0505", "outline": "#7F1D1D", "border": "#991B1B"},
+      "background": {"image": {"asset": "nte-c002", "fit": "top", "dim": 0.56}},
+      "assets": [{"id": "nte-c002", "path": "002.webp", "sha256": "ad654144126b1069e6d45a9ca5df829b26cc4e9eb02a17cff8f47174c215c639", "bytes": 132474}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c003-scarlet-gaze",
+      "name": {"es": "NTE • Scarlet Gaze", "en": "NTE • Scarlet Gaze"},
+      "colors": {"accent": "#B91C1C", "onAccent": "#FEF2F2", "background": "#080404", "surface": "#140808", "surfaceHigh": "#201010", "railPanel": "#0A0404", "textPrimary": "#FEE2E2", "textSecondary": "#FECACA", "focus": "#EF4444", "onFocus": "#1A0505", "outline": "#7F1D1D", "border": "#991B1B"},
+      "background": {"image": {"asset": "nte-c003", "fit": "top", "dim": 0.57}},
+      "assets": [{"id": "nte-c003", "path": "003.webp", "sha256": "c85f008df3cc173616b42e25d095de896f82a9e9013d6fd31f20a64492938ff4", "bytes": 179548}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c004-golden-ember",
+      "name": {"es": "NTE • Golden Ember", "en": "NTE • Golden Ember"},
+      "colors": {"accent": "#F59E0B", "onAccent": "#1A0A00", "background": "#0C0804", "surface": "#1A1408", "surfaceHigh": "#2A2010", "railPanel": "#100C06", "textPrimary": "#FFFBEB", "textSecondary": "#FCD34D", "focus": "#FBBF24", "onFocus": "#1A0A00", "outline": "#B45309", "border": "#D97706"},
+      "background": {"image": {"asset": "nte-c004", "fit": "top", "dim": 0.52}},
+      "assets": [{"id": "nte-c004", "path": "004.webp", "sha256": "b006bb6cbd021f79c5998d3c20194aa56dbe8a35d3da43cd32f6fa1422dafac5", "bytes": 262670}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c005-pink-neon",
+      "name": {"es": "NTE • Pink Neon", "en": "NTE • Pink Neon"},
+      "colors": {"accent": "#EC4899", "onAccent": "#1A0A12", "background": "#0F0810", "surface": "#1A1018", "surfaceHigh": "#2A1824", "railPanel": "#120A12", "textPrimary": "#FDF2F8", "textSecondary": "#F9A8D4", "focus": "#F472B6", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"},
+      "background": {"image": {"asset": "nte-c005", "fit": "top", "dim": 0.51}},
+      "assets": [{"id": "nte-c005", "path": "005.webp", "sha256": "ea35ba87cf192d234f85d377575ea097b076fa6c6fe1955863c61cf58a3f136d", "bytes": 110260}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c006-cyber-red",
+      "name": {"es": "NTE • Cyber Red", "en": "NTE • Cyber Red"},
+      "colors": {"accent": "#E11D48", "onAccent": "#FFFFFF", "background": "#0A0406", "surface": "#160A0E", "surfaceHigh": "#241218", "railPanel": "#0C0608", "textPrimary": "#FFE8EC", "textSecondary": "#C49AA0", "focus": "#FB7185", "onFocus": "#1A0508", "outline": "#4A1520", "border": "#6B1F30"},
+      "background": {"image": {"asset": "nte-c006", "fit": "top", "dim": 0.54}},
+      "assets": [{"id": "nte-c006", "path": "006.webp", "sha256": "7975aeef9c6ee22fdf89a9221a93fffd0f78f3023d0b898886aba1f0befe4ca9", "bytes": 119336}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c007-midnight-rose",
+      "name": {"es": "NTE • Midnight Rose", "en": "NTE • Midnight Rose"},
+      "colors": {"accent": "#F43F5E", "onAccent": "#FFFFFF", "background": "#0A0406", "surface": "#180A0E", "surfaceHigh": "#26141A", "railPanel": "#0E0608", "textPrimary": "#FFE4E6", "textSecondary": "#FECDD3", "focus": "#FB7185", "onFocus": "#1A0508", "outline": "#9F1239", "border": "#BE123C"},
+      "background": {"image": {"asset": "nte-c007", "fit": "top", "dim": 0.53}},
+      "assets": [{"id": "nte-c007", "path": "007.webp", "sha256": "dc888d2bdc859ba980b8475180f56b55396fdd22801df8091bbdc2b227cb4426", "bytes": 135260}],
+      "adjustable": {"background": true}
+    },
+    {
+      "id": "nte-c008-violet-spark",
+      "name": {"es": "NTE • Violet Spark", "en": "NTE • Violet Spark"},
+      "colors": {"accent": "#A855F7", "onAccent": "#1A0A20", "background": "#0A0610", "surface": "#160C1C", "surfaceHigh": "#241428", "railPanel": "#0C0814", "textPrimary": "#F3E8FF", "textSecondary": "#D8B4FE", "focus": "#C084FC", "onFocus": "#1A0A20", "outline": "#4C1D95", "border": "#6B21A8"},
+      "background": {"image": {"asset": "nte-c008", "fit": "top", "dim": 0.52}},
+      "assets": [{"id": "nte-c008", "path": "008.webp", "sha256": "8c658960f6a2516c7fd76e9eb798eb474d4f0caf066af738682e55b8aee03e49", "bytes": 116716}],
+      "adjustable": {"background": true}
+    }
+  ]
+}
