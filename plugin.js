@@ -1,24 +1,19 @@
-// Apply screen for one-tap theme apply (go.useTheme)
-// Pack: Susejing/Susejing-Themes-NTE-Part1
-
+// Apply screen for Susejing NTE Clean Part 1
 const THEMES = [
-  { "id": "nte-c001-crimson-city", "nameEs": "NTE • Crimson City", "nameEn": "NTE • Crimson City" },
-  { "id": "nte-c002-tomato-lacrimosa", "nameEs": "NTE • Tomato Lacrimosa", "nameEn": "NTE • Tomato Lacrimosa" },
-  { "id": "nte-c003-scarlet-gaze", "nameEs": "NTE • Scarlet Gaze", "nameEn": "NTE • Scarlet Gaze" },
-  { "id": "nte-c004-golden-ember", "nameEs": "NTE • Golden Ember", "nameEn": "NTE • Golden Ember" },
-  { "id": "nte-c005-pink-neon", "nameEs": "NTE • Pink Neon", "nameEn": "NTE • Pink Neon" },
-  { "id": "nte-c006-cyber-red", "nameEs": "NTE • Cyber Red", "nameEn": "NTE • Cyber Red" },
-  { "id": "nte-c007-midnight-rose", "nameEs": "NTE • Midnight Rose", "nameEn": "NTE • Midnight Rose" },
-  { "id": "nte-c008-violet-spark", "nameEs": "NTE • Violet Spark", "nameEn": "NTE • Violet Spark" }
+  { id: "nte-c001-crimson-city", nameEs: "NTE • Crimson City", nameEn: "NTE • Crimson City" },
+  { id: "nte-c002-tomato-lacrimosa", nameEs: "NTE • Tomato Lacrimosa", nameEn: "NTE • Tomato Lacrimosa" },
+  { id: "nte-c003-scarlet-gaze", nameEs: "NTE • Scarlet Gaze", nameEn: "NTE • Scarlet Gaze" },
+  { id: "nte-c004-golden-ember", nameEs: "NTE • Golden Ember", nameEn: "NTE • Golden Ember" },
+  { id: "nte-c005-pink-neon", nameEs: "NTE • Pink Neon", nameEn: "NTE • Pink Neon" },
+  { id: "nte-c006-cyber-red", nameEs: "NTE • Cyber Red", nameEn: "NTE • Cyber Red" },
+  { id: "nte-c007-midnight-rose", nameEs: "NTE • Midnight Rose", nameEn: "NTE • Midnight Rose" },
+  { id: "nte-c008-violet-spark", nameEs: "NTE • Violet Spark", nameEn: "NTE • Violet Spark" }
 ];
 const PACK_TITLE = "Susejing NTE Clean Part 1";
 const GALLERY_REPO = "Susejing/Susejing-Gallery";
 
 function isEs(lang) {
-  try {
-    var l = lang || (typeof kino !== "undefined" && kino.lang) || "es";
-    return String(l).toLowerCase().indexOf("en") !== 0;
-  } catch (e) { return true; }
+  return String(lang || kino.lang || "es").toLowerCase().indexOf("en") !== 0;
 }
 
 function themeCards(activeTheme, es) {
@@ -60,7 +55,7 @@ export async function screen(ctx) {
     {
       type: "Text",
       text: es
-        ? "Toca Aplicar para usar el tema en toda la app. También en Ajustes > Apariencia."
+        ? "Toca Aplicar para usar el tema en toda la app. Tambien en Ajustes > Apariencia."
         : "Tap Apply to use the theme across the app. Also in Settings > Appearance.",
       style: "body",
       color: "muted"
