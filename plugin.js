@@ -1,2 +1,2 @@
-// Susejing Themes - NTE Clean Part 1
-module.exports = {};
+// Susejing NTE Clean Part 1 - theme-only plugin
+export {};
